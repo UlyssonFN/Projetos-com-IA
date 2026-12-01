@@ -1,8 +1,8 @@
 # Projetos desenvolvidos com apoio de IA
 
-Sou **Ulysson Fontenele Nobre**, da DataStock. Esta vitrine reúne cinco ideias que levei a sistemas funcionais: automação comercial, controle de frota, gestão de armazém, delivery e ensino de programação.
+Sou **Ulysson Fontenele Nobre**, da DataStock. Aqui apresento sistemas que desenvolvo com apoio de IA, da automação comercial ao ensino de programação.
 
-A IA fez parte do processo de desenvolvimento. Cada projeto abaixo parte de um problema concreto e mostra como a solução foi estruturada.
+Cada projeto parte de um problema concreto e mostra a solução, as tecnologias usadas e uma captura do sistema em funcionamento. Novos projetos serão adicionados à vitrine conforme forem desenvolvidos.
 
 - [PDV DataStock](#pdv-datastock) · Ponto de venda publicado online
 - [GestãoFrota](#gestãofrota) · Inspeções, abastecimentos e manutenção
